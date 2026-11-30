@@ -8,4 +8,4 @@
 | 2 · Arquitecturas para visión (S03) | [evento2/parte_a_respuestas.md](evento2/parte_a_respuestas.md) | [evento2/sesion_03_6_integrador_eurosat.ipynb](evento2/sesion_03_6_integrador_eurosat.ipynb) |
 | 3 · Secuencias y modelos fundacionales (S05–S06) | [evento3/parte_a_respuestas.md](evento3/parte_a_respuestas.md) | [evento3/sesion_06_6_integrador_estilo_llm.ipynb](evento3/sesion_06_6_integrador_estilo_llm.ipynb) |
 
-Enunciados: [EAFIT-IA/si7011-DeepLearning/evaluations](https://github.com/EAFIT-IA/si7011-DeepLearning/tree/main/evaluations). Metodología: Spec-Driven Development (`docs/`, `specs/`, `AGENTS.md`, `MEMORY.md`).
+Enunciados: [EAFIT-IA/si7011-DeepLearning/evaluations](https://github.com/EAFIT-IA/si7011-DeepLearning/tree/main/evaluations). Metodología: Spec-Driven Development (`docs/`, `specs/`, `MEMORY.md`).
