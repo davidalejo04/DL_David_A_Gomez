@@ -1,0 +1,14 @@
+.venv/
+data/
+mlruns/
+mlflow.db
+*.pt
+lora_estilo/
+sft_*/
+eval_tmp/
+predicciones.csv
+data_card.json
+covtype*
+.ipynb_checkpoints/
+__pycache__/
+.claude/settings.local.json
